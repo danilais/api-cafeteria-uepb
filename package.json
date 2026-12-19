@@ -1,0 +1,13 @@
+{
+  "name": "api-cafeteria-uepb",
+  "version": "1.0.0",
+  "description": "API REST de Cafeteria em Node.js e Express com middlewares e persistência em JSON.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

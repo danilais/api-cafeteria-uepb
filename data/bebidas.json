@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "Espresso Duplo",
+    "preco": 9.5,
+    "tamanhoMl": 60,
+    "temperatura": "quente"
+  },
+  {
+    "id": 2,
+    "nome": "Iced Latte Baunilha",
+    "preco": 16,
+    "tamanhoMl": 300,
+    "temperatura": "gelado"
+  }
+]
